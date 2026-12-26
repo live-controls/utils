@@ -3,7 +3,7 @@
 namespace LiveControls\Utils;
 
 use Exception;
-use LiveControls\Utils\Enums\SocialSecurityNumberTypes;
+use LiveControls\Utils\Enums\SocialSecurityNumberType;
 
 class SocialSecurity
 {
@@ -151,16 +151,16 @@ class SocialSecurity
      * Returns the SocialSecurityNumberType of the $ssn string
      *
      * @param string $ssn
-     * @return SocialSecurityNumberTypes
+     * @return SocialSecurityNumberType
      */
-    public static function getSocialSecurityNumberType(string $ssn): SocialSecurityNumberTypes
+    public static function getSocialSecurityNumberType(string $ssn): SocialSecurityNumberType
     {
         if(self::isValidCPF($ssn)){
-            return SocialSecurityNumberTypes::CPF;
+            return SocialSecurityNumberType::CPF;
         }elseif(self::isValidCNPJ($ssn)){
-            return SocialSecurityNumberTypes::CNPJ;
+            return SocialSecurityNumberType::CNPJ;
         }else{
-            return SocialSecurityNumberTypes::INVALID;
+            return SocialSecurityNumberType::INVALID;
         }
     }
 }

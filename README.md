@@ -70,7 +70,7 @@ Contains helpers to Carbon time objects and more.
 
 ## Enums
 
-#### SocialSecurityNumberTypes
+#### SocialSecurityNumberType
 Contains several types of brazilian social security numbers to ease their check and manipulation. Is used by the SocialSecurity class.
 
 ## Exceptions

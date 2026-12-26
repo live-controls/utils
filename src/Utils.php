@@ -2,7 +2,7 @@
 
 namespace LiveControls\Utils;
 
-use LiveControls\Utils\Enums\SocialSecurityNumberTypes;
+use LiveControls\Utils\Enums\SocialSecurityNumberType;
 use Carbon\Carbon;
 use RoundingMode;
 
@@ -229,11 +229,11 @@ class Utils
      * Returns the SocialSecurityNumberType of the $ssn string
      *
      * @param string $ssn
-     * @return SocialSecurityNumberTypes
+     * @return SocialSecurityNumberType
      * 
      * @deprecated v2.0 - Use \LiveControls\Utils\SocialSecurity::getSocialSecurityNumberType() instead
      */
-    public static function getSocialSecurityNumberType(string $ssn): SocialSecurityNumberTypes
+    public static function getSocialSecurityNumberType(string $ssn): SocialSecurityNumberType
     {
         return SocialSecurity::getSocialSecurityNumberType($ssn);
     }
